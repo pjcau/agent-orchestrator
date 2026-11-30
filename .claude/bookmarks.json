@@ -886,5 +886,11 @@
     "added": "2026-11-25T17:58:18Z",
     "source": "github-star",
     "notes": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference | Language: C++ | Topics: ai, computer-vision, deep-learning, deploy-ai, diffusion-models"
+  },
+  {
+    "url": "https://github.com/drandyhaas/KiCadRoutingTools",
+    "added": "2026-11-29T21:24:57Z",
+    "source": "github-star",
+    "notes": "A set of Python/Rust tools to aid routing in KiCad | Language: Python | Topics: kicad, pcb, routing"
   }
 ]
