@@ -892,5 +892,11 @@
     "added": "2026-11-29T21:24:57Z",
     "source": "github-star",
     "notes": "A set of Python/Rust tools to aid routing in KiCad | Language: Python | Topics: kicad, pcb, routing"
+  },
+  {
+    "url": "https://github.com/headroomlabs-ai/headroom",
+    "added": "2026-12-02T18:04:55Z",
+    "source": "github-star",
+    "notes": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server. | Language: Python | Topics: agent, ai, anthropic, claude-code, compression"
   }
 ]
