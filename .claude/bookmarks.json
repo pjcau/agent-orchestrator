@@ -898,5 +898,11 @@
     "added": "2026-12-02T18:04:55Z",
     "source": "github-star",
     "notes": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server. | Language: Python | Topics: agent, ai, anthropic, claude-code, compression"
+  },
+  {
+    "url": "https://github.com/nand2mario/tangcore",
+    "added": "2026-12-06T17:56:47Z",
+    "source": "github-star",
+    "notes": "FPGA gaming distribution for Sipeed Tang FPGA boards - NES, SNES, GBA, MegaDrive/Genesis and SMS | Language: Batchfile"
   }
 ]
