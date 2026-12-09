@@ -475,7 +475,14 @@
       "improvements": [],
       "outcome": "llm-error",
       "reason": "OpenRouter API error: HTTP Error 401: Unauthorized"
+    },
+    "https://github.com/jingyaogong/minimind": {
+      "processed_at": "2026-12-09T14:17:43.368918+00:00",
+      "summary": "llm-error: OpenRouter API error: HTTP Error 401: Unauthorized",
+      "improvements": [],
+      "outcome": "llm-error",
+      "reason": "OpenRouter API error: HTTP Error 401: Unauthorized"
     }
   },
-  "last_run": "2026-12-08T12:51:00.860593+00:00"
+  "last_run": "2026-12-09T14:17:43.368989+00:00"
 }
