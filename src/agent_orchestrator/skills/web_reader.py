@@ -93,11 +93,14 @@ class WebReaderSkill(Skill):
             )
 
         try:
-            async with aiohttp.ClientSession() as session, session.get(
-                url,
-                timeout=aiohttp.ClientTimeout(total=self._timeout),
-                headers={"User-Agent": "AgentOrchestrator-ResearchScout/1.0"},
-            ) as resp:
+            async with (
+                aiohttp.ClientSession() as session,
+                session.get(
+                    url,
+                    timeout=aiohttp.ClientTimeout(total=self._timeout),
+                    headers={"User-Agent": "AgentOrchestrator-ResearchScout/1.0"},
+                ) as resp,
+            ):
                 if resp.status != 200:
                     return SkillResult(
                         success=False,

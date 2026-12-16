@@ -388,11 +388,14 @@ async def test_image_ocr_missing_tesseract_binary_raises_dependency_error(
 
     import pytesseract
 
-    with patch.object(
-        pytesseract,
-        "image_to_string",
-        side_effect=pytesseract.TesseractNotFoundError(),
-    ), pytest.raises(DependencyMissingError) as exc_info:
+    with (
+        patch.object(
+            pytesseract,
+            "image_to_string",
+            side_effect=pytesseract.TesseractNotFoundError(),
+        ),
+        pytest.raises(DependencyMissingError) as exc_info,
+    ):
         await converter.convert(str(img_path))
 
     msg = str(exc_info.value).lower()

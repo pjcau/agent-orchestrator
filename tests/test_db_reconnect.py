@@ -18,7 +18,6 @@ class FakeConnectionDoesNotExistError(Exception):
     """Simulate asyncpg.exceptions.ConnectionDoesNotExistError."""
 
 
-
 # Rename to match the pattern checked in _acquire
 FakeConnectionDoesNotExistError.__name__ = "ConnectionDoesNotExistError"
 

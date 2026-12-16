@@ -19,10 +19,8 @@ class EmptyChannelError(Exception):
     """Raised when reading from an empty channel."""
 
 
-
 class InvalidUpdateError(Exception):
     """Raised when a channel receives conflicting updates."""
-
 
 
 class BaseChannel(ABC, Generic[V, U]):

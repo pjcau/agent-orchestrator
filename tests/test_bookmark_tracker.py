@@ -207,9 +207,7 @@ class TestCleanupOldEntries:
         state = {
             "processed": {
                 "https://example-old.test": {"processed_at": old_date},
-                "https://example-new.test": {
-                    "processed_at": datetime.now(UTC).isoformat()
-                },
+                "https://example-new.test": {"processed_at": datetime.now(UTC).isoformat()},
             }
         }
         removed = cleanup_old_entries(state, max_age_days=30)
@@ -220,9 +218,7 @@ class TestCleanupOldEntries:
     def test_no_entries_to_remove(self):
         state = {
             "processed": {
-                "https://example-recent.test": {
-                    "processed_at": datetime.now(UTC).isoformat()
-                },
+                "https://example-recent.test": {"processed_at": datetime.now(UTC).isoformat()},
             }
         }
         removed = cleanup_old_entries(state, max_age_days=30)

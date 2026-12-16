@@ -686,10 +686,13 @@ class TestMCPClientManager:
         transport.connect = AsyncMock()  # type: ignore[method-assign]
 
         config = MCPServerConfig(transport="stdio", command=["bad-server"])
-        with patch(
-            "agent_orchestrator.core.mcp_client.StdioTransport",
-            return_value=transport,
-        ), pytest.raises(RuntimeError):
+        with (
+            patch(
+                "agent_orchestrator.core.mcp_client.StdioTransport",
+                return_value=transport,
+            ),
+            pytest.raises(RuntimeError),
+        ):
             manager = MCPClientManager()
             await manager.add_server("bad", config)
 
