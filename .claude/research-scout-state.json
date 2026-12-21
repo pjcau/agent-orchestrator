@@ -559,7 +559,14 @@
       "improvements": [],
       "outcome": "llm-error",
       "reason": "OpenRouter API error: HTTP Error 401: Unauthorized"
+    },
+    "https://github.com/headroomlabs-ai/headroom": {
+      "processed_at": "2026-12-21T08:26:42.956122+00:00",
+      "summary": "llm-error: OpenRouter API error: HTTP Error 401: Unauthorized",
+      "improvements": [],
+      "outcome": "llm-error",
+      "reason": "OpenRouter API error: HTTP Error 401: Unauthorized"
     }
   },
-  "last_run": "2026-12-20T07:38:02.178636+00:00"
+  "last_run": "2026-12-21T08:26:42.956207+00:00"
 }
