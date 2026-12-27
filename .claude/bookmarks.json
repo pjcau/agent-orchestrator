@@ -910,5 +910,11 @@
     "added": "2026-12-20T22:20:01Z",
     "source": "github-star",
     "notes": "Unofficial native PC ports of Neo Geo MVS games (static recompilation), with online rollback play, training mode and replays | Language: C++"
+  },
+  {
+    "url": "https://github.com/hridaya423/kelvin",
+    "added": "2026-12-26T21:29:01Z",
+    "source": "github-star",
+    "notes": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents. | Language: Rust | Topics: ai-agents, autorouter, claude-code, eda, electronics"
   }
 ]
