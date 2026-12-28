@@ -916,5 +916,11 @@
     "added": "2026-12-26T21:29:01Z",
     "source": "github-star",
     "notes": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents. | Language: Rust | Topics: ai-agents, autorouter, claude-code, eda, electronics"
+  },
+  {
+    "url": "https://github.com/ruvnet/RuView",
+    "added": "2026-12-28T06:44:50Z",
+    "source": "github-star",
+    "notes": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video. | Language: Rust | Topics: claude, claude-code, esp32, firmware, home-assistant"
   }
 ]

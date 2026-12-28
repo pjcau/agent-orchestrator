@@ -587,7 +587,14 @@
       "improvements": [],
       "outcome": "llm-error",
       "reason": "OpenRouter API error: HTTP Error 401: Unauthorized"
+    },
+    "https://github.com/ruvnet/RuView": {
+      "processed_at": "2026-12-28T09:22:52.696556+00:00",
+      "summary": "llm-error: OpenRouter API error: HTTP Error 401: Unauthorized",
+      "improvements": [],
+      "outcome": "llm-error",
+      "reason": "OpenRouter API error: HTTP Error 401: Unauthorized"
     }
   },
-  "last_run": "2026-12-27T08:15:08.708484+00:00"
+  "last_run": "2026-12-28T09:22:52.696645+00:00"
 }
