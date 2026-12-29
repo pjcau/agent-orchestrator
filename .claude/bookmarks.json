@@ -922,5 +922,11 @@
     "added": "2026-12-28T06:44:50Z",
     "source": "github-star",
     "notes": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video. | Language: Rust | Topics: claude, claude-code, esp32, firmware, home-assistant"
+  },
+  {
+    "url": "https://github.com/giltal/ESP32_P4_Launcher",
+    "added": "2026-12-28T21:46:09Z",
+    "source": "github-star",
+    "notes": "ESP32-P4 launcher that loads relocatable PAPP v2 apps from SD into PSRAM and runs them behind versioned interfaces (display, audio, input, threads) | Language: C"
   }
 ]
